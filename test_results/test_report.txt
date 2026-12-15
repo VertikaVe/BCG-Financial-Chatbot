@@ -1,0 +1,88 @@
+GFC FINANCIAL CHATBOT - AUTOMATED TEST REPORT
+Run date (UTC): 2026-12-15 10:17
+Python 3.12.3 | pandas 3.0.6 | Linux
+Command: python -m unittest -v test_chatbot
+This file is the unmodified output of that command (header lines excepted).
+======================================================================
+test_6_company_comparison_revenue (test_chatbot.TestComparisonAndRanking.test_6_company_comparison_revenue) ... ok
+test_6b_comparison_net_income_all_three (test_chatbot.TestComparisonAndRanking.test_6b_comparison_net_income_all_three) ... ok
+test_8_highest_revenue (test_chatbot.TestComparisonAndRanking.test_8_highest_revenue) ... ok
+test_8b_highest_net_income (test_chatbot.TestComparisonAndRanking.test_8b_highest_net_income) ... ok
+test_9_highest_operating_cash_flow (test_chatbot.TestComparisonAndRanking.test_9_highest_operating_cash_flow) ... ok
+test_best_year_for_one_company (test_chatbot.TestComparisonAndRanking.test_best_year_for_one_company) ... ok
+test_fiscal_year_end_note_on_comparisons (test_chatbot.TestComparisonAndRanking.test_fiscal_year_end_note_on_comparisons) ... ok
+test_lowest_revenue (test_chatbot.TestComparisonAndRanking.test_lowest_revenue) ... ok
+test_tesla_net_income_definition_note (test_chatbot.TestComparisonAndRanking.test_tesla_net_income_definition_note) ... ok
+test_csv_readable_and_shape (test_chatbot.TestDataLoading.test_csv_readable_and_shape) ... ok
+test_every_figure_matches_task1_values (test_chatbot.TestDataLoading.test_every_figure_matches_task1_values) ... ok
+test_missing_column_gives_clear_error (test_chatbot.TestDataLoading.test_missing_column_gives_clear_error) ... ok
+test_missing_file_gives_clear_error (test_chatbot.TestDataLoading.test_missing_file_gives_clear_error) ... ok
+test_no_missing_values_or_duplicates (test_chatbot.TestDataLoading.test_no_missing_values_or_duplicates) ... ok
+test_10_invalid_company (test_chatbot.TestErrorHandling.test_10_invalid_company) ... ok
+test_10b_invalid_company_lowercase_and_unknown_name (test_chatbot.TestErrorHandling.test_10b_invalid_company_lowercase_and_unknown_name) ... ok
+test_11_unsupported_query (test_chatbot.TestErrorHandling.test_11_unsupported_query) ... ok
+test_12_missing_value_in_a_cell (test_chatbot.TestErrorHandling.test_12_missing_value_in_a_cell) ... ok
+test_12b_missing_row (test_chatbot.TestErrorHandling.test_12b_missing_row) ... ok
+test_12c_ranking_skips_missing_values_and_says_so (test_chatbot.TestErrorHandling.test_12c_ranking_skips_missing_values_and_says_so) ... ok
+test_12d_change_with_missing_previous_year (test_chatbot.TestErrorHandling.test_12d_change_with_missing_previous_year) ... ok
+test_all_metrics_with_missing_cell (test_chatbot.TestErrorHandling.test_all_metrics_with_missing_cell) ... ok
+test_empty_and_symbol_only_input (test_chatbot.TestErrorHandling.test_empty_and_symbol_only_input) ... ok
+test_replies_are_plain_ascii (test_chatbot.TestErrorHandling.test_replies_are_plain_ascii)
+Replies must print safely on any console (e.g. Windows). ... ok
+test_unavailable_year (test_chatbot.TestErrorHandling.test_unavailable_year) ... ok
+test_unsupported_company_mixed_with_supported (test_chatbot.TestErrorHandling.test_unsupported_company_mixed_with_supported) ... ok
+test_fmt_money (test_chatbot.TestFormatting.test_fmt_money) ... ok
+test_capitalisation_and_extra_spaces (test_chatbot.TestInputHandling.test_capitalisation_and_extra_spaces) ... ok
+test_different_phrasings_and_fy_formats (test_chatbot.TestInputHandling.test_different_phrasings_and_fy_formats) ... ok
+test_exit_and_quit_detection (test_chatbot.TestInputHandling.test_exit_and_quit_detection) ... ok
+test_follow_up_suggestions_are_present (test_chatbot.TestInputHandling.test_follow_up_suggestions_are_present) ... ok
+test_greeting (test_chatbot.TestInputHandling.test_greeting) ... ok
+test_help_command (test_chatbot.TestInputHandling.test_help_command) ... ok
+test_list_what_is_available (test_chatbot.TestInputHandling.test_list_what_is_available) ... ok
+test_end_of_input_ends_session_cleanly (test_chatbot.TestInteractiveLoop.test_end_of_input_ends_session_cleanly) ... ok
+test_exit_command_ends_session (test_chatbot.TestInteractiveLoop.test_exit_command_ends_session) ... ok
+test_main_reports_missing_dataset (test_chatbot.TestInteractiveLoop.test_main_reports_missing_dataset) ... ok
+test_main_runs_demo_mode (test_chatbot.TestInteractiveLoop.test_main_runs_demo_mode) ... ok
+test_multiple_questions_then_quit (test_chatbot.TestInteractiveLoop.test_multiple_questions_then_quit) ... ok
+test_company_only_non_financial_question_is_unsupported (test_chatbot.TestRangesAndPrompts.test_company_only_non_financial_question_is_unsupported) ... ok
+test_compare_without_anything_asks_for_metric_politely (test_chatbot.TestRangesAndPrompts.test_compare_without_anything_asks_for_metric_politely) ... ok
+test_from_to_range_includes_middle_year (test_chatbot.TestRangesAndPrompts.test_from_to_range_includes_middle_year) ... ok
+test_1_revenue_retrieval (test_chatbot.TestRetrieval.test_1_revenue_retrieval) ... ok
+test_2_net_income_retrieval (test_chatbot.TestRetrieval.test_2_net_income_retrieval) ... ok
+test_3_assets_retrieval (test_chatbot.TestRetrieval.test_3_assets_retrieval) ... ok
+test_4_liabilities_retrieval (test_chatbot.TestRetrieval.test_4_liabilities_retrieval) ... ok
+test_5_operating_cash_flow_retrieval (test_chatbot.TestRetrieval.test_5_operating_cash_flow_retrieval) ... ok
+test_all_45_company_metric_year_combinations (test_chatbot.TestRetrieval.test_all_45_company_metric_year_combinations)
+Every combination returns exactly the dataset value (nothing invented). ... ok
+test_all_metrics_for_company_and_year (test_chatbot.TestRetrieval.test_all_metrics_for_company_and_year) ... ok
+test_multiple_metrics_in_one_question (test_chatbot.TestRetrieval.test_multiple_metrics_in_one_question) ... ok
+test_source_question_returns_url_from_dataset (test_chatbot.TestRetrieval.test_source_question_returns_url_from_dataset) ... ok
+test_company_first_then_all (test_chatbot.TestStateManagement.test_company_first_then_all) ... ok
+test_company_first_then_metric (test_chatbot.TestStateManagement.test_company_first_then_metric) ... ok
+test_follow_up_other_metric_uses_remembered_company (test_chatbot.TestStateManagement.test_follow_up_other_metric_uses_remembered_company) ... ok
+test_follow_up_other_year (test_chatbot.TestStateManagement.test_follow_up_other_year) ... ok
+test_follow_up_what_about_another_company (test_chatbot.TestStateManagement.test_follow_up_what_about_another_company) ... ok
+test_metric_without_company_shows_all_companies (test_chatbot.TestStateManagement.test_metric_without_company_shows_all_companies) ... ok
+test_new_question_overrides_pending_question (test_chatbot.TestStateManagement.test_new_question_overrides_pending_question) ... ok
+test_reset_clears_context (test_chatbot.TestStateManagement.test_reset_clears_context) ... ok
+test_year_only_answer_keeps_asking_for_metric (test_chatbot.TestStateManagement.test_year_only_answer_keeps_asking_for_metric) ... ok
+test_7_microsoft_revenue_change (test_chatbot.TestYearOverYear.test_7_microsoft_revenue_change) ... ok
+test_7_pct_change_formula (test_chatbot.TestYearOverYear.test_7_pct_change_formula) ... ok
+test_7b_tesla_net_income_change (test_chatbot.TestYearOverYear.test_7b_tesla_net_income_change) ... ok
+test_all_task1_growth_rates_match (test_chatbot.TestYearOverYear.test_all_task1_growth_rates_match) ... ok
+test_change_with_no_company_covers_all_companies (test_chatbot.TestYearOverYear.test_change_with_no_company_covers_all_companies) ... ok
+test_change_without_years_uses_latest_two_years (test_chatbot.TestYearOverYear.test_change_without_years_uses_latest_two_years) ... ok
+test_chatbot_reports_every_task1_growth_rate (test_chatbot.TestYearOverYear.test_chatbot_reports_every_task1_growth_rate) ... ok
+test_highest_growth (test_chatbot.TestYearOverYear.test_highest_growth) ... ok
+test_increase_and_decrease_wording (test_chatbot.TestYearOverYear.test_increase_and_decrease_wording) ... ok
+test_no_prior_year_is_handled (test_chatbot.TestYearOverYear.test_no_prior_year_is_handled) ... ok
+test_pct_change_missing_inputs_are_safe (test_chatbot.TestYearOverYear.test_pct_change_missing_inputs_are_safe) ... ok
+test_pct_change_zero_denominator_is_safe (test_chatbot.TestYearOverYear.test_pct_change_zero_denominator_is_safe) ... ok
+test_trend_over_all_years (test_chatbot.TestYearOverYear.test_trend_over_all_years) ... ok
+test_unchanged_value_is_reported_as_unchanged (test_chatbot.TestYearOverYear.test_unchanged_value_is_reported_as_unchanged) ... ok
+test_zero_denominator_in_chatbot (test_chatbot.TestYearOverYear.test_zero_denominator_in_chatbot) ... ok
+
+----------------------------------------------------------------------
+Ran 75 tests in 0.280s
+
+OK
